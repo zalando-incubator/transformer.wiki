@@ -29,4 +29,4 @@ Here are the weights Transformer will specify in the corresponding locustfile:
 This means that Locust will run `scenario2.har` 3 times as much as
 `scenario1.har`.
 
-:bulb: If you have groups of scenarios that _taken together_ should have a weight compared to other _groups_ (instead of per-scenario weights), see [**hierarchical scenarios**](Hierarchical-scenarios).
+:bulb: If you have _groups_ of scenarios that _taken together_ should have a weight compared to other _groups_ (instead of per-scenario weights), see [**hierarchical scenarios**](Hierarchical-scenarios).
