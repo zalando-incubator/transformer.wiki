@@ -26,7 +26,7 @@ scenarios/
 └── Switzerland.weight
 ```
 
-The "weight file" of directories (`Germany.weight`, `Switzerland.weight`) are
+The weight files of directories (`Germany.weight`, `Switzerland.weight`) are
 similar to [scenario weight files](Specifying-weights) but apply to the whole
 directory (relatively to other directories of the same level).
 Thus, in the previous example, if `Germany.weight` is `6` and
