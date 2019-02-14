@@ -2,6 +2,8 @@ By default, Transformer considers that all scenarios have the same weight 1,
 which means they should all be executed as often as the others.
 
 You can specify a **different weight for each HAR file** by creating an **associated weight file**.
+For example, to give a weight to the `abc.har` scenario, create a `abc.weight` file in the same directory.
+`abc.weight` should contain the weight you want to associate to `abc.har`, like `2` or `76`.
 
 :information_source: _Weights must be positive, non-null integers due to how Locust works._
 
