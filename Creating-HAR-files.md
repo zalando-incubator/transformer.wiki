@@ -4,7 +4,7 @@
 [JSON]: https://en.wikipedia.org/wiki/JSON
 
 **Anyone can easily create HAR files using a web browser.**
-Here, we use Google Chrome, but the steps for Firefox are extremely similar (and other browsers probably follow the same pattern).
+Here, we use Chrome, but the steps for Firefox are extremely similar (and other browsers probably follow the same pattern).
 
 # Record a scenario
 
