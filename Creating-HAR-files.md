@@ -3,6 +3,8 @@
 [HAR]: https://en.wikipedia.org/wiki/.har
 [JSON]: https://en.wikipedia.org/wiki/JSON
 
+Transformer converts these files into a program that [load tests](https://en.wikipedia.org/wiki/Load_testing) the corresponding websites by replaying the recorded scenarios at large scale.
+
 **Anyone can easily create HAR files using a web browser.**
 Here, we use Chrome, but the steps for Firefox are extremely similar (and other browsers probably follow the same pattern).
 
