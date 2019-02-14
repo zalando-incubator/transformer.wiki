@@ -1,4 +1,4 @@
-[HAR (**H**TTP **Ar**chive) files][HAR] are [JSON][] files storing everything needed to “replay” a web browsing session (e.g. the act of reading through various posts in a forum).
+[HAR (**H**TTP **Ar**chive) files][HAR] are [JSON][] files storing everything needed to “replay” a web browsing session (e.g. the act of clicking and reading through various posts in a forum).
 
 [HAR]: https://en.wikipedia.org/wiki/.har
 [JSON]: https://en.wikipedia.org/wiki/JSON
