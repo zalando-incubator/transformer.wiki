@@ -20,12 +20,12 @@ See **[our README][README]** for basic information like:
 
 # How-to …
 
-- [Create a HAR file](howto-create-har-files)
-- [Specify how much a scenario is run compared to others](howto-specify-weights)
-- [Organize your scenarios in a hierarchy](howto-hierarchical-scenarios)
-- [Use plugins](howto-use-plugins)
-- [Write plugins](howto-write-plugins)
-- [Contribute to Transformer](howto-contribute)
+- [Create a HAR file](Creating-HAR-files)
+- [Specify how much a scenario is run compared to others](Specifying-weights)
+- [Organize your scenarios in a hierarchy](Hierarchical-scenarios)
+- [Use plugins](Using-plugins)
+- [Write plugins](Writing-plugins)
+- [Contribute to Transformer](Contributing)
 
 # Other topics
 
