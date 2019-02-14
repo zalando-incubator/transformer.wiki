@@ -1,0 +1,32 @@
+<p align="center">
+<img src="https://github.com/zalando-incubator/Transformer/blob/master/images/transformer.png"/>
+<br>
+<a href="https://travis-ci.org/zalando-incubator/Transformer"><img src="https://travis-ci.org/zalando-incubator/Transformer.svg?branch=master"/></a>
+<a href="https://www.codacy.com/app/thilp/Transformer"><img src="https://api.codacy.com/project/badge/Grade/10b3feb4e4814429bf288b87443a6c72"/></a>
+<a href="https://www.codacy.com/app/thilp/Transformer"><img src="https://api.codacy.com/project/badge/Coverage/10b3feb4e4814429bf288b87443a6c72"/></a>
+</p>
+
+This is the main page of [Transformer](https://github.com/zalando-incubator/Transformer)'s documentation.
+Welcome!
+
+# Getting started
+
+See **[our README][README]** for basic information like:
+- how to **install** Transformer,
+- how to use the `transformer` **command-line tool**,
+- how to use Transformer as a **Python library**.
+
+[README]: https://github.com/zalando-incubator/Transformer/blob/master/README.md
+
+# How-to …
+
+- [Create a HAR file](howto-create-har-files)
+- [Specify how much a scenario is run compared to others](howto-specify-weights)
+- [Organize your scenarios in a hierarchy](howto-hierarchical-scenarios)
+- [Use plugins](howto-use-plugins)
+- [Write plugins](howto-write-plugins)
+- [Contribute to Transformer](howto-contribute)
+
+# Other topics
+
+- [Versioning](versioning)
