@@ -5,7 +5,7 @@ You can specify a **different weight for each HAR file** by creating an **associ
 For example, to give a weight to the `abc.har` scenario, create a `abc.weight` file in the same directory.
 `abc.weight` should contain the weight you want to associate to `abc.har`, like `2` or `76`.
 
-:information_source: _Weights must be positive, non-null integers due to how Locust works._
+:information_source: _Weights must be positive, non-null **integers** due to how Locust works._
 
 Consider the following group of scenario files displayed in a shell:
 
