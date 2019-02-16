@@ -4,6 +4,6 @@ Transformer's conversion between HAR and locustfile is very **simple**: at its c
 [task-decorator]: https://docs.locust.io/en/stable/api.html#task-decorator
 [TaskSet]: https://docs.locust.io/en/stable/api.html#taskset-class
 
-Anything more complex has to happen via Transformer's plugin system.
-Thanks to this separation, we keep Transformer's core small and generic, and users easily add the features they need without having to fork Transformer or learn its internals.
+**Anything more complex** has to happen via the **plugin system.**
+Thanks to this separation, we keep Transformer's core small and generic, and users easily add the features they need without having to fork Transformer or learn about its internals.
 
