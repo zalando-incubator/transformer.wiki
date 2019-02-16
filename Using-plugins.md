@@ -51,7 +51,11 @@ from sys import stdout
 import transformer
 
 scenarios = [...]
-transformer.dump(stdout, scenarios, plugins=["transformer.plugins.sanitize_headers"])
+transformer.dump(
+    stdout,
+    scenarios,
+    plugins=["transformer.plugins.sanitize_headers"]
+)
 ```
 
 # Plugin examples
