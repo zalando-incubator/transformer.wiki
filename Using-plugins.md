@@ -60,7 +60,10 @@ transformer.dump(
 
 # Plugin examples
 
-All implemented for our needs at Zalando:
+Shipping with Transformer (under `transformer.plugin.*`):
+  - [_Sanitize Headers_][sanitize_headers]: Remove Chrome-specific pseudo-headers not actually exchanged with the target, but added to the HAR file by the recording tool.
+
+Implemented for our needs at Zalando:
   - Convert a specific incoming cookie into a header sent with each outgoing request.
   - Emit [OpenTracing spans](https://opentracing.io/docs/overview/spans/) in all outgoing requests.
   - Extract an ID from some real incoming response and insert it at a placeholder in a subsequent outgoing request.
