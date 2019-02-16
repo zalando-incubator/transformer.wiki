@@ -7,3 +7,39 @@ Transformer's conversion between HAR and locustfile is very **simple**: at its c
 **Anything more complex** has to happen via the **plugin system.**
 Thanks to this separation, we keep Transformer's core small and generic, and users easily add the features they need without having to fork Transformer or learn about its internals.
 
+# Where to find plugins
+
+Plugins come from different sources:
+  - Some of them are shipped with Transformer itself: for instance, [_Sanitize Headers_][sanitize_headers] is so useful that it is enabled by default.
+  - Others can be distributed on PyPI: since plugins are regular Python modules, they can be reused like any library.
+  - What is still missing can simply be implemented by you. The [_Writing plugins_](Writing-plugins) section explains how to do this.
+
+[sanitize_headers]: https://github.com/zalando-incubator/Transformer/blob/master/transformer/plugins/sanitize_headers.md
+
+# How to use a specific plugin
+
+Plugins are normal Python modules, so they have an identifier. For instance, the [_Sanitize Headers_][sanitize_headers] is identified by `transformer.plugins.sanitize_headers`, which is the name of its module. (You would usually not explicitly enable _Sanitize Headers_, since it is enabled by default, but it serves as an example here.)
+
+When you know the name of a plugin, you can tell Transformer to use it either with the `transformer` command-line tool, or with functions of the Transformer library.
+
+## Command-line
+
+Use the `-p`/`--plugin` option with the plugin identifier:
+
+```bash
+$ transformer -p transformer.plugins.sanitize_headers ...
+```
+
+Specify that option multiple times (with other plugin identifiers) to enable multiple plugins.
+
+## Library
+
+Use the `dump` or `dumps` method and provide the names of the plugins you want to use to the `plugins` argument:
+
+```py
+from sys import stdout
+import transformer
+
+scenarios = [...]
+transformer.dump(stdout, scenarios, plugins=["transformer.plugins.sanitize_headers"])
+```
