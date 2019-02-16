@@ -7,6 +7,16 @@ Transformer's conversion between HAR and locustfile is very **simple**: at its c
 **Anything more complex** has to happen via the **plugin system.**
 Thanks to this separation, we keep Transformer's core small and generic, and users easily add the features they need without having to fork Transformer or learn about its internals.
 
+<!-- toc -->
+
+- [Where to find plugins](#where-to-find-plugins)
+- [How to use a specific plugin](#how-to-use-a-specific-plugin)
+  * [Command-line](#command-line)
+  * [Library](#library)
+- [Plugin examples](#plugin-examples)
+
+<!-- tocstop -->
+
 # Where to find plugins
 
 Plugins come from different sources:
@@ -43,3 +53,10 @@ import transformer
 scenarios = [...]
 transformer.dump(stdout, scenarios, plugins=["transformer.plugins.sanitize_headers"])
 ```
+
+# Plugin examples
+
+All implemented for our needs at Zalando:
+  - Convert a specific incoming cookie into a header sent with each outgoing request.
+  - Emit [OpenTracing spans](https://opentracing.io/docs/overview/spans/) in all outgoing requests.
+  - Extract an ID from some real incoming response and insert it at a placeholder in a subsequent outgoing request.
