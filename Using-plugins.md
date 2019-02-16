@@ -28,7 +28,7 @@ Plugins come from different sources:
 
 # How to use a specific plugin
 
-Plugins are normal Python modules, so they have an identifier. For instance, the [_Sanitize Headers_][sanitize_headers] is identified by `transformer.plugins.sanitize_headers`, which is the name of its module. (You would usually not explicitly enable _Sanitize Headers_, since it is enabled by default, but it serves as an example here.)
+**Plugins are normal Python modules**, so they have an **identifier**. For instance, the [_Sanitize Headers_][sanitize_headers] is identified by `transformer.plugins.sanitize_headers`, which is the name of its module. (You would usually not explicitly enable _Sanitize Headers_, since it is enabled by default, but it serves as an example here.)
 
 When you know the name of a plugin, you can tell Transformer to use it either with the `transformer` command-line tool, or with functions of the Transformer library.
 
