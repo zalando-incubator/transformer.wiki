@@ -40,7 +40,7 @@ Use the `-p`/`--plugin` option with the plugin identifier:
 $ transformer -p transformer.plugins.sanitize_headers ...
 ```
 
-Specify that option multiple times (with other plugin identifiers) to enable multiple plugins.
+Specify that option multiple times (with appropriate plugin identifiers) to enable the corresponding plugins.
 
 ## Library
 
