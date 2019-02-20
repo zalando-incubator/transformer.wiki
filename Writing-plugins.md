@@ -29,6 +29,28 @@ For example, an authentication plugin could target only tasks that make requests
 It would not need to modify scenarios or Python code.
 
 To let Transformer know that this plugin must be executed with task objects passed as input (and not, say, scenario objects), the plugin's author must announce that **the plugin satisfies a specific contract**: the "OnTask" contract.
+Other contracts exist for other categories of internal objects, and can be combined for plugins that interact with multiple categories.
 
 ### Implementation details
 
+Technically, a Transformer plugin is a **Python function _F_** in a module _M_ and that **announces a contract _C_**.
+The "name" of the plugin (as provided to Transformer) is actually the **qualified name of _M_**.
+
+To announce its contract, the function _F_ is **decorated with `transformer.plugins.plugin`** and the appropriate contract _C_, which is a member of the `transformer.plugins.Contract` [enum][]:
+
+[enum]: https://docs.python.org/3/library/enum.html
+
+```py
+from transformer.plugins import plugin, Contract
+
+@plugin(Contract.OnTask)
+def my_plugin(t: Task) -> Task:
+   ...
+```
+
+(Here the contract _C_ is `Contract.OnTask`, which makes the plugin receive all internal objects of category "task" one-by-one.)
+
+The module _M_ can contain **other functions**: if they are not decorated with `@plugin`, they will _not_ be considered plugins, but they can still be used by a function that is a plugin.
+
+You can also have **multiple `@plugin`-decorated functions** in the same module: they will _all_ be plugins **under the same name**, but their relative order of execution is not specified.
+For that reason, if multiple plugins should be executed one after the other in a specific order, they should be **implemented in different modules**.
