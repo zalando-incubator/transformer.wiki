@@ -20,13 +20,13 @@ See **[our README][README]** for basic information like:
 
 # How-to …
 
-- [**Create a HAR file**](Creating-HAR-files)
-- [Specify **how much a scenario is run** compared to others](Specifying-weights)
-- [Organize your scenarios in a **hierarchy**](Hierarchical-scenarios)
-- [**Ignore specific requests** from your HAR files](Ignoring-urls)
-- [**Use** plugins](Using-plugins)
-- [**Write** plugins](Writing-plugins)
-- [**Contribute** to Transformer](Contributing)
+- [**Create a HAR file**](Creating-HAR-files) :seedling: 
+- [Specify **how much a scenario is run** compared to others](Specifying-weights) :balance_scale: 
+- [Organize your scenarios in a **hierarchy**](Hierarchical-scenarios) :open_file_folder: 
+- [**Ignore specific requests** from your HAR files](Ignoring-urls) :see_no_evil: 
+- [**Use** plugins](Using-plugins) :dancer: 
+- [**Write** plugins](Writing-plugins) :rocket: 
+- [**Contribute** to Transformer](Contributing) :1st_place_medal: 
 
 # Other topics
 
