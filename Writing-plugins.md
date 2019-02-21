@@ -37,7 +37,7 @@ exist for other categories of internal objects, and can be combined for plugins 
 ### Implementation details
 
 Technically, a Transformer plugin is a **Python function _F_** in a module _M_ and that **announces a contract _C_**.
-The "name" of the plugin (as provided to Transformer) is actually the **qualified name of _M_**.
+The "name" of the plugin (as provided to Transformer) is actually the **qualified name of _M_** (see _[Name resolution](#name-resolution)_ below for details).
 
 To announce its contract, the function _F_ is **decorated with `transformer.plugins.plugin`** and the appropriate contract _C_, which is a member of the [`transformer.plugins.Contract`][contract] [enum][]:
 
@@ -58,3 +58,14 @@ The module _M_ can contain **other functions**: if they are not decorated with `
 
 You can also have **multiple `@plugin`-decorated functions** in the same module: they will _all_ be plugins **under the same name**, but their relative order of execution is not specified.
 For that reason, if multiple plugins should be executed one after the other in a specific order, they should be **implemented in different modules**.
+
+### Name resolution
+
+Let's say our `mod/sub.py` file contains a plugin function called `my_plugin` as in the previous section.
+
+Let's also assume that your Python import path is configured so that you can
+execute `from mod.sub import my_plugin` successfully.
+
+You can use this custom plugin by passing its name to Transformer.
+Your plugin's name is **not** the name of the function (`my_plugin` or `mod.sub.my_plugin`)
+but the name of the module containing it (just `mod.sub`).
