@@ -29,7 +29,8 @@ For example, an authentication plugin could target only tasks that make requests
 It would not need to modify scenarios or Python code.
 
 To let Transformer know that this plugin must be executed with task objects passed as input (and not, say, scenario objects), the plugin's author must announce that **the plugin satisfies a specific contract**: the "OnTask" contract.
-Other contracts exist for other categories of internal objects, and can be combined for plugins that interact with multiple categories.
+[Other contracts](https://github.com/zalando-incubator/Transformer/blob/master/transformer/plugins/contracts.py)
+exist for other categories of internal objects, and can be combined for plugins that interact with multiple categories.
 
 ### Implementation details
 
