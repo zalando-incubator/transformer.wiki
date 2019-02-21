@@ -1,6 +1,14 @@
 If the plugins that come with Transformer (or that you find on PyPI) don't
 cover your use-cases, you can implement and use your own plugins.
 
+<!-- toc -->
+
+- [High-level design](#high-level-design)
+- [Implementation details](#implementation-details)
+- [Name resolution](#name-resolution)
+
+<!-- tocstop -->
+
 ### High-level design
 
 Transformer converts data from a HAR file into a locustfile:
