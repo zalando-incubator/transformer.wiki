@@ -39,8 +39,9 @@ exist for other categories of internal objects, and can be combined for plugins 
 Technically, a Transformer plugin is a **Python function _F_** in a module _M_ and that **announces a contract _C_**.
 The "name" of the plugin (as provided to Transformer) is actually the **qualified name of _M_**.
 
-To announce its contract, the function _F_ is **decorated with `transformer.plugins.plugin`** and the appropriate contract _C_, which is a member of the `transformer.plugins.Contract` [enum][]:
+To announce its contract, the function _F_ is **decorated with `transformer.plugins.plugin`** and the appropriate contract _C_, which is a member of the [`transformer.plugins.Contract`][contract] [enum][]:
 
+[contract]: https://github.com/zalando-incubator/Transformer/blob/6519740c10d863cb77689968a2521ac6a153d199/transformer/plugins/contracts.py#L63
 [enum]: https://docs.python.org/3/library/enum.html
 
 ```py
