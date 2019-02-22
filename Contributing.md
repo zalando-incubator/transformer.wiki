@@ -38,7 +38,7 @@ In this case, please send us a **pull request** as described in the [Contribute 
 
 [new-feature-req]: https://github.com/zalando-incubator/Transformer/issues/new?template=feature_request.md&labels=enhancement
 
-To request a new feature, [open an issue][new-feature-req] and summarize the desired functionality and its use case.
+To request a new feature, **[open an issue][new-feature-req]** and summarize the desired functionality and its use case.
 Set the issue label to "enhancement".
 
 ## Contribute code
