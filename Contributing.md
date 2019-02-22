@@ -43,6 +43,24 @@ Set the issue label to "enhancement".
 
 ## Contribute code
 
+### Setting up a dev environment
+
+[Poetry]: https://poetry.eustace.io/docs/#installation
+
+The only required dependency for local development is [Poetry][].
+
+Once you have Poetry, you can simply use `make` to install all necessary dependencies
+and run all tests and linters.
+This reproduces what will happen in our continuous integration pipeline, so you won't get surprised.
+
+### Conventions
+
+[black]: https://black.readthedocs.io/en/stable/
+[flake8]: http://flake8.pycqa.org/en/latest/
+
+- [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/ambv/black) All source code is formatted using **[black][]**.
+- **[flake8][]** must not find any problems.
+
 ### Workflow
 
 [new-issue]: https://github.com/zalando-incubator/Transformer/issues/new/choose
@@ -80,24 +98,6 @@ Set the issue label to "enhancement".
 - Your pull request must be approved :thumbsup: by two [maintainers][] before it is merged.
 
 Thanks for your contributions!
-
-### Setting up a dev environment
-
-[Poetry]: https://poetry.eustace.io/docs/#installation
-
-The only required dependency for local development is [Poetry][].
-
-Once you have Poetry, you can simply use `make` to install all necessary dependencies
-and run all tests and linters.
-This reproduces what will happen in our continuous integration pipeline, so you won't get surprised.
-
-### Conventions
-
-[black]: https://black.readthedocs.io/en/stable/
-[flake8]: http://flake8.pycqa.org/en/latest/
-
-- [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/ambv/black) All source code is formatted using **[black][]**.
-- **[flake8][]** must not find any problems.
 
 ### Commit messages
 
