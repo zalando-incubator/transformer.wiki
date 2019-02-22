@@ -2,9 +2,18 @@
 
 There are multiple ways of getting involved:
 
+<!-- toc -->
+
 - [Report a bug](#report-a-bug)
 - [Suggest a feature](#suggest-a-feature)
 - [Contribute code](#contribute-code)
+  * [Workflow](#workflow)
+  * [Setting up a dev environment](#setting-up-a-dev-environment)
+  * [Conventions](#conventions)
+  * [Commit messages](#commit-messages)
+  * [Sign your work](#sign-your-work)
+
+<!-- tocstop -->
 
 Make sure you always follow our simple **[code of conduct][coc]**.
 If you need help, please reach out to us by [opening an issue][new-issue].
